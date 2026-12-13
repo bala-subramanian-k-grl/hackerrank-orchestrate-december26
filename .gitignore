@@ -1,0 +1,14 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Generated files (AGENTS.md: keep out of version control)
+/log.txt
+/output.csv
+/code.zip
+/chat_transcript.zip
+/agent-trace.zip
+/submission-stage/
+code/runs/
+__pycache__/
